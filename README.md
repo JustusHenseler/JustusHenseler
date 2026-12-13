@@ -1,6 +1,6 @@
-Greetings, I’m Justus Henseler! 
+Greetings, I’m Justus! 
 I’m passionate about quantitative finance and data science, with a particular focus on time series forecasting and the macro-finance interface. 
-On this GitHub profile, I will continuously upload and maintain coding projects as part of my personal and professional development.
+
 
 **Expertise & Interests**
 - Multivariate time series & state-space models  
@@ -8,6 +8,11 @@ On this GitHub profile, I will continuously upload and maintain coding projects 
 - (M)GARCH processes and volatility modeling  
 - Portfolio optimization and covariance estimation  
 - Yield Curve forecasting, factor models and diffusion indexes
+- Financial instrument valuation & derivatives pricing 
 - Functional Data Analysis
+- Macroeconomic modelling & monetary policy
+- AI engineering (from LLMs to agentic systems)
 
-I recently graduated with a M.Sc. in Economics from the University of Cologne with a strong focus on statistics & econometrics. I’m currently working as a Data Science Intern at Capetec GmbH.
+I hold an M.Sc. in Economics from the University of Cologne, specializing in statistics and econometrics. My professional background includes experience in applied data science, risk management and quantiative finance.
+
+I use this GitHub profile to explore these interests through personal coding projects, research replications and the development of reusable quantitative tools. As part of my ongoing personal and professional development, I aim to continuously expand and maintain a collection of projects combining financial and economic theory, statistical methods and emerging AI technologies.
